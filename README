@@ -1,0 +1,87 @@
+# Text analyzer / Daniella shye
+
+## Extensions:
+
+* Task 1: Preprocessing Text Data- Implemented a text processing pipeline that reads, cleans, and filters sentences from input files.
+
+Removed unwanted words, punctuation, and normalized text to lowercase.
+
+Processed names and alternative names from the given files for further analysis.
+
+* Task 2: Sequence Frequency Analysis
+
+Counted occurrences of word sequences of different lengths in the processed text.
+
+Extracted all possible subsequences up to a given length and stored their frequencies.
+
+* Task 3: Name Frequency Analysis
+
+Counted the occurrences of names and their nicknames within the processed text.
+
+Used a dictionary structure to map names to their variants and counted appearances efficiently.
+
+* Task 4: Key Sequence Matching
+
+Implemented functionality to find key sequences in processed text.
+
+Mapped sequences to the sentences they appear in, enabling structured retrieval.
+
+* Task 5: Context Extraction for Names
+
+Extracted word sequences surrounding names and their nicknames.
+
+Created structured data where each name is linked to its contextual sequences.
+
+* Task 6: Finding Direct Connections Between People
+
+Identified connections between people based on their co-occurrences in text.
+
+Used a sliding window approach to determine direct relationships between individuals.
+
+* Task 7: Finding Paths Between People
+
+Built an undirected graph from name connections.
+
+Implemented a search algorithm to determine whether two people are connected within a certain distance.
+
+* Extension Task 8: Fixed-Length Path Search
+
+Implemented a search algorithm to find exact-length paths between two people.
+
+Ensured that connections of a specific length could be identified accurately in the relationship graph.
+
+* Extension Task 9: Sentence Clustering
+
+Grouped sentences based on shared word similarities.
+
+Used a graph-based clustering approach to identify related sentences based on a threshold of shared words.
+
+
+## Design
+
+* Program structure - 
+I chose to divide the classes this way for several reasons: 
+
+1. Clear Responsibility Allocation: Each class has a well-defined role, making it easier to maintain 
+and extend the project.
+
+2. Improved Readability: With distinct responsibilities, it is clear where each feature is implemented, making the project easier to navigate.
+
+3. Ease of Testing and Debugging: By keeping different functionalities in separate classes, it is easier to isolate issues, write unit tests, and verify correctness.
+
+4. Designed each task as a separate class to ensure modularity and reusability.
+
+* Choice of Data base-
+I chose dictionaries, sets, and lists for the following reasons:
+
+1. Deque provides O(1) time complexity for append and pop operations, making it preferable over lists for handling large-scale sentence searching
+
+2. Dictionaries - much more efficient in search (o(1) run time) 
+
+3. Sets - efficient in remove duplicataions, such as words and sequences. faster than lists.
+
+4. Lists - used for storing sequences and sentences while preserving order.
+
+ 
+
+

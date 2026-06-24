@@ -1,0 +1,25 @@
+# 0:00
+# Project intoduction
+python3 main.py --help
+
+# 0:13
+# Presentation of the program structure
+
+# 0:39
+# Explanation of class Task4 the data structure that will perform a search in O(1) runtime
+
+# 1:23 
+# Explanation of the extension Task8 
+
+# 2:40
+# Explanation of the extension Task8
+
+# 3:34
+C:/Users/danie/AppData/Local/Programs/Python/Python312/python.exe main.py -t 8 -p Q6_examples\example_1\Q6_result1_w4_t4.json --threshold 2 --windowsize 2 --pairs Q8_examples\example_1\people_connections_1.json --fixed_length 3
+C:/Users/danie/AppData/Local/Programs/Python/Python312/python.exe main.py -t 9 -s Q9_examples\example_1\sentences_small_1.csv -r Data\REMOVEWORDS.csv --threshold 1
+
+# 4:02 
+# Analysis of the running times of classes Task8 and Task9
+
+# 4:29 
+# Presentation of the files that support the program (convert_to_json and project_helper)
